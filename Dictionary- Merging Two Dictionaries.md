@@ -9,10 +9,25 @@ To write a Python program that merges **two dictionaries** and combines their ke
    - The merged result will combine keys from both dictionaries. If a key exists in both, the value from `dict2` will overwrite that from `dict1`.
 3. Call the `merge()` function and print the merged dictionary.
 
-## 🧾 Program
+## 📝 Program
 
-Add code here
+```python
+dict1 = {'a': 1, 'b': 2, 'c': 3}
+dict2 = {'c': 30, 'd': 4, 'e': 5}
+
+def merge(d1, d2):
+    return {**d1, **d2}
+
+merged = merge(dict1, dict2)
+print(merged)
+```
 
 ## Output
 
+```
+{'a': 1, 'b': 2, 'c': 30, 'd': 4, 'e': 5}
+```
+
 ## Result
+
+Thus, the Python program to merge two dictionaries using the `**` unpacking operator and combine their key-value pairs was written and executed successfully, and the output was verified.
